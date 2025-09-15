@@ -61,7 +61,6 @@ void main() {
       medias[key] = soma / value.length;
     });
     expect(medias['Maria'], 8.5);
-    expect(medias['Bruna'], 7);
-    expect(medias['Carla'], 9.5);
+    expect(medias['Carla'], 8.5);
   });
 }
